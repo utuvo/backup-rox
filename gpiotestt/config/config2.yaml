@@ -1,0 +1,5 @@
+pin_backward: GPIO24
+pin_foward: GPIO23
+pin_pwm: 12
+topic_path: motor2_speed
+node_name: motor2_node

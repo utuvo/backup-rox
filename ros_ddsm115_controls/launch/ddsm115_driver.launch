@@ -1,0 +1,6 @@
+<launch>
+  <node name="ddsm115_driver" pkg="ros_ddsm115_controls" type="ddsm115_driver_node" output="screen">
+    <param name="port" value="/dev/ttyACM0"/>
+    <param name="baudrate" value="115200"/>
+  </node>
+</launch>

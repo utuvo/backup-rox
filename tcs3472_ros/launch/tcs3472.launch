@@ -1,0 +1,5 @@
+<launch>
+    <node name="colorsensor" pkg="tcs3472_ros" type="tcs3472_node.py"  output="screen">
+        
+    </node> 
+</launch>

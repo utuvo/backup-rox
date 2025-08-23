@@ -1,0 +1,8 @@
+<launch>
+    <include file="$(find my_rober)/launch/joystick_control.launch">
+        
+    </include>   
+    <include file="$(find drivertest)/launch/driver_test.launch">
+        
+    </include>
+</launch>

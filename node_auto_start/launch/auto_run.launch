@@ -1,0 +1,10 @@
+<launch>
+    <include file="$(find my_rober)/launch/joystick_control.launch">
+        
+    </include> 
+    <include file="$(find tcs3472_ros)/launch/tcs3472.launch">
+        
+    </include>
+    <include file="$(find gpiotestt)/launch/driver_runall.launch">
+    </include>
+</launch>

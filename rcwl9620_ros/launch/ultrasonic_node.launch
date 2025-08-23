@@ -1,0 +1,7 @@
+<launch>
+    <node name="ultrasonic_node" 
+        pkg="rcwl9620_ros" 
+        type="rcwl9620_node.py" 
+        output="screen">
+    </node>
+</launch>

@@ -1,0 +1,8 @@
+<launch>
+    <rosparam command="load" file="$(find gpiotestt)/config/config1.yaml"/>
+    
+    <node name="DCMotor1" pkg="gpiotestt" type="driver_test.py"  output="screen">
+        
+    </node>
+
+</launch>

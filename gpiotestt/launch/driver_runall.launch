@@ -1,0 +1,8 @@
+<launch>
+    <!-- 2モータ同時制御ノード -->
+    <rosparam command="load" file="$(find gpiotestt)/config/config1.yaml"/>
+    <rosparam command="load" file="$(find gpiotestt)/config/config2.yaml"/>
+    
+    <node name="dual_motor_node" pkg="gpiotestt" type="driver_test.py" output="screen">
+    </node>
+</launch>

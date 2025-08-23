@@ -1,0 +1,4 @@
+<launch>
+  <!-- モータードライバノードを起動 -->
+  <node pkg="drivertest" type="driver_test.py" name="drivertest" output="screen" />
+</launch>
